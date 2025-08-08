@@ -1,0 +1,53 @@
+{
+  "expo": {
+    "name": "MyFriend Messenger",
+    "slug": "myfriend-messenger",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#007AFF"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.myfriend.messenger"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#007AFF"
+      },
+      "package": "com.myfriend.messenger",
+      "permissions": [
+        "CAMERA",
+        "RECORD_AUDIO",
+        "READ_EXTERNAL_STORAGE",
+        "WRITE_EXTERNAL_STORAGE"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "O aplicativo acessa suas fotos para permitir que você compartilhe imagens nas conversas.",
+          "cameraPermission": "O aplicativo acessa sua câmera para permitir que você tire fotos e grave vídeos."
+        }
+      ],
+      [
+        "expo-av",
+        {
+          "microphonePermission": "O aplicativo acessa seu microfone para permitir que você grave mensagens de áudio."
+        }
+      ]
+    ]
+  }
+}

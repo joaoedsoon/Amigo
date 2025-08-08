@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#25D366;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#128C7E;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background Circle -->
+  <circle cx="512" cy="512" r="480" fill="url(#gradient)" stroke="#fff" stroke-width="20"/>
+  
+  <!-- Chat Bubble -->
+  <path d="M300 350 C300 300, 350 250, 400 250 L650 250 C700 250, 750 300, 750 350 L750 550 C750 600, 700 650, 650 650 L450 650 L350 750 L350 650 C300 650, 300 600, 300 550 Z" fill="#fff" opacity="0.9"/>
+  
+  <!-- Message Lines -->
+  <rect x="380" y="320" width="280" height="30" rx="15" fill="#25D366"/>
+  <rect x="380" y="380" width="200" height="30" rx="15" fill="#25D366"/>
+  <rect x="380" y="440" width="240" height="30" rx="15" fill="#25D366"/>
+  
+  <!-- Phone Icon -->
+  <circle cx="600" cy="550" r="40" fill="#25D366"/>
+  <path d="M585 535 C585 530, 590 525, 595 525 L605 525 C610 525, 615 530, 615 535 L615 565 C615 570, 610 575, 605 575 L595 575 C590 575, 585 570, 585 565 Z" fill="#fff"/>
+  <rect x="590" y="540" width="20" height="3" fill="#25D366"/>
+  <rect x="590" y="547" width="20" height="3" fill="#25D366"/>
+  <rect x="590" y="554" width="20" height="3" fill="#25D366"/>
+</svg>
